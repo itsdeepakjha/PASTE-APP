@@ -106,7 +106,7 @@ function App() {
 
         <div className="content">
           <div className="title-row">
-            <div><p className="eyebrow">My workspace</p><h1>{activeView}</h1></div>
+            <div><p className="eyebrow">My paste workspace</p><h1>{activeView}</h1></div>
             <button className="sort-button">Last modified <ChevronDown size={16} /></button>
           </div>
 
